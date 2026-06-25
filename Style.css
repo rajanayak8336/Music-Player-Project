@@ -10,7 +10,8 @@ body{
     justify-content:center;
     align-items:center;
     height:100vh;
-    background:linear-gradient(135deg,#4a9fc1,#b69ccf);
+    background:  url('./assets/music_bg.png') no-repeat center;
+    background-size: cover;
 }
 
 .player-container{
